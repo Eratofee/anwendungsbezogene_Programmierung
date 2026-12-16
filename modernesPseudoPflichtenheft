@@ -1,0 +1,33 @@
+1. Idee und Ziel
+1.1 Wie heißt dein Programm?
+1.2 Was soll dein Programm grundsätzlich können?
+1.3 Welches Problem soll es lösen?
+1.4. Wer soll es benutzen?
+1.5. Was soll der Benutzer am Ende erhalten oder erreichen?
+2. Funktionen
+2.1 Welche Funktionen muss das Programm unbedingt haben?
+2.2 Welche Funktionen wären zusätzlich schön, sind aber zunächst optional?
+2.3 Was soll der Benutzer selbst entscheiden oder einstellen können?
+2.4 Welche Aufgaben soll das Programm automatisch erledigen?
+3. Eingabe und Ausgabe
+3.1 Welche Informationen benötigt das Programm vom Benutzer?
+3.2 In welcher Form werden diese eingegeben? (Text, Zahl, Datei, Mausklick …)
+3.3 Welche Verarbeitung soll mit den Eingaben stattfinden?
+3.4 Wie soll das Ergebnis ausgegeben werden? (Text, Bild, Klang, Tabelle …)
+3.5 Gib ein konkretes Beispiel für eine Eingabe und das erwartete Ergebnis.
+4. Programmablauf
+4.1 Was passiert unmittelbar nach dem Start?
+4.2 Was passiert danach Schritt für Schritt?
+4.3 An welchen Stellen muss das Programm Entscheidungen treffen?
+4.4 Welche Schritte sollen wiederholt werden können?
+4.5 Wann endet das Programm oder wann kann der Benutzer es verlassen?
+5. Oberfläche und Gestaltung
+5.1 Soll das Programm als HTML laufen? (ja :-) )
+5.2 Welche Elemente soll die Oberfläche enthalten? (Buttons, Bilder, Eingabefelder …)
+5.3 Wie soll die Oberfläche aussehen?
+5.4 Wie soll der Benutzer mit dem Programm interagieren?
+6. Sonderfälle und Fehler
+6.1 Was soll passieren, wenn der Benutzer eine falsche Eingabe macht?
+6.2 Was soll passieren, wenn eine Eingabe fehlt?
+6.3 Welche anderen ungewöhnlichen Situationen könnten auftreten?
+6.4 Welche Rückmeldung soll der Benutzer dann bekommen?
